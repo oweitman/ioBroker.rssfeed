@@ -41,7 +41,7 @@
     "@iobroker/vis-2-widgets-react-dev": "^4.0.4",
     "@iobroker/vis-2-widgets-testing": "^2.0.1",
     "@tsconfig/node22": "^22.0.7",
-    "@types/node": "^22.20.4",
+    "@types/node": "^22.20.7",
     "@types/proxyquire": "^1.3.31",
     "@typescript/native": "npm:typescript@~7.0.2",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
